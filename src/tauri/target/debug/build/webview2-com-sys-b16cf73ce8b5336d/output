@@ -1,0 +1,2 @@
+cargo:rustc-link-search=native=D:\TITOPS\nexus\src\tauri\target\debug\build\webview2-com-sys-b16cf73ce8b5336d\out\x64
+cargo:rustc-link-lib=advapi32
